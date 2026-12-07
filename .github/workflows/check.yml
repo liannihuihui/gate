@@ -8,6 +8,8 @@ name: VPN Gate Node Check
 #     - cron: '*/30 * * * *'
 
 on:
+  schedule:
+    - cron: '15 0 * * *'   # 每天执行一次（UTC 00:15，对应北京时间 08:15）
   workflow_dispatch:
     inputs:
       max_nodes:
