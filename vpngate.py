@@ -59,8 +59,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
     "8.133.184.126:443",
-    "62.60.235.207:443",
-    "62.60.235.91:443",
+    
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
